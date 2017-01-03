@@ -6,7 +6,7 @@
   </p>
 </details>
 
-<details> 
+<details  open> 
   <summary>**English**</summary>
   <p>
    * [Установка](https://github.com/abc-z/test/wiki/Install)
