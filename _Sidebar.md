@@ -1,18 +1,42 @@
 # Content
 
-<details> 
+<details open> 
   <summary>**Русский**</summary>
   <p>
-   * [Установка](https://github.com/abc-z/test/wiki/Install)
-   * [Установка](https://github.com/abc-z/test/wiki/Install) 
+   * <details> 
+      <summary>[Описание](https://github.com/abc-z/test/wiki/Install)</summary> 
+      <p>
+      * Раздел1
+      * Раздел2
+      </p>
+   * <details> 
+      <summary>[Установка и настройка](https://github.com/abc-z/test/wiki/Install)</summary> 
+      <p>
+      * Раздел1
+      * Раздел2
+      </p>
+   * <details> 
+      <summary>[Кастомизация]()</summary> 
+      <p>
+      * Раздел1
+      * Раздел2
+      </p> 
+   * <details> 
+      <summary>Для разрабочиков</summary> 
+      <p>
+      * Раздел1
+      * Раздел2
+      </p>
   </p>
 </details>
 
 <details  open> 
   <summary>**English**</summary>
   <p>
-   * [Установка](https://github.com/abc-z/test/wiki/Install)
-   * [Установка](https://github.com/abc-z/test/wiki/Install) 
+   * [Overview](https://github.com/abc-z/test/wiki/Install)
+   * [Install and config](https://github.com/abc-z/test/wiki/Install)
+   * [Customization](https://github.com/abc-z/test/wiki/Install) 
+   * [Developer]()
   </p>
 </details>
 
