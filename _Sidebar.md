@@ -14,30 +14,36 @@
     * Раздел2
     </p>
     </details>
-    * <details><summary>[Установка и настройка]()</summary>
+    * <details><summary>[Кастомизация]()</summary>
          <p>
          * Раздел1
          * Раздел2
          </p>
   
       </details>
+        * <details><summary>[Для разработчиков]()</summary>
+             <p>
+             * Раздел1
+             * Раздел2
+            </p>
+            </details>
 
 
 **English**
 
-* <details><summary>[Описание](https://github.com/abc-z/test/wiki/Install)</summary> 
+* <details><summary>[Overview](https://github.com/abc-z/test/wiki/Install)</summary> 
     <p>
     * Раздел1
     * Раздел2
     </p>
     </details>
- * <details><summary>[Установка и настройка]()</summary> 
+ * <details><summary>[Install and config]()</summary> 
     <p>
     * Раздел1
     * Раздел2
     </p>
     </details>
-    * <details><summary>[Установка и настройка]()</summary>
+    * <details><summary>[Customization]()</summary>
          <p>
          * Раздел1
          * Раздел2
