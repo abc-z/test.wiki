@@ -20,7 +20,7 @@
          </p>
   
       </details>
-        4. <details><summary>[Для разработчиков]()</summary>
+       4. <details><summary>[Для разработчиков]()</summary>
              <p>
              * Раздел1
              * Раздел2
