@@ -1,17 +1,5 @@
 # Content
 
-**Русский2**
-<details><summary>[**Описание**](https://github.com/abc-z/test/wiki/Install)</summary>
-  <p>
-  * Раздел1
-  * Раздел2
-  </p>
-</details>
-<details><summary>[**Установка и настройка**](https://github.com/abc-z/test/wiki/Install)</summary>
-    * Раздел1
-    * Раздел2
-</details>
-
 **Русский**
  1. <details><summary>[**Описание**](https://github.com/abc-z/test/wiki/Install)</summary> 
     * Раздел1
