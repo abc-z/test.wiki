@@ -1,6 +1,7 @@
 # Content
 
-**Русский**
+*Русский*
+
  1. <details><summary>[**Описание**](https://github.com/abc-z/test/wiki/Install)</summary> 
     * Раздел1
     * Раздел2
