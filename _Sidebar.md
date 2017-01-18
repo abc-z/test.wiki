@@ -7,7 +7,7 @@
     * Раздел1
     * Раздел2
     </p></details>
-* <details><summary>[Установка и настройка]()</summary> 
+ * <details><summary>[Установка и настройка]()</summary> 
     <p>
     * Раздел1
     * Раздел2
