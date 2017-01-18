@@ -1,45 +1,17 @@
-# Content
-
 ### Русский
- 1. <details><summary>[**Описание**](https://github.com/abc-z/test/wiki/Install)</summary> 
-    * Раздел1
-    * Раздел2
-    </details>
- 2. <details><summary>[**Установка и настройка**]()</summary> 
-    * Раздел1
-    * Раздел2
-    </details>
-    3. <details><summary>[**Кастомизация**]()</summary>
-         <p>
-         * [Раздел1](http://ya.ru)
-         * Раздел2
-         </p></details>
-         4. <details><summary>[Для разработчиков]()</summary>
-             <p>
-             * Раздел1
-             * Раздел2
-            </p>
-            </details>
-
-
-**English**
-
-* <details><summary>[Overview](https://github.com/abc-z/test/wiki/Install)</summary> 
-    <p>
-    * Раздел1
-    * Раздел2
-    </p>
-    </details>
- * <details><summary>[Install and config]()</summary> 
-    <p>
-    * Раздел1
-    * Раздел2
-    </p>
-    </details>
-    * <details><summary>[Customization]()</summary>
-         <p>
-         * Раздел1
-         * Раздел2
-         </p>
-  
-      </details>
+<details><summary>[**Описание**](https://github.com/abc-z/test/wiki/RuGeneral)</summary>
+ * [Введение](https://github.com/abc-z/test/wiki/RuGeneral#inroduction)
+ * [Основные возможности](https://github.com/abc-z/test/wiki/RuGeneral#features)
+</details>
+<details><summary>[**Установка и настройка**](https://github.com/abc-z/test/wiki/RuConfig)</summary> 
+ * [Системные требования](https://github.com/abc-z/test/wiki/RuConfig#system-requiments)
+ * [Установка](https://github.com/abc-z/test/wiki/RuConfig#install)
+ * [Настройка (config.json)](https://github.com/abc-z/test/wiki/RuConfig#config)
+ * [Рекомендации](https://github.com/abc-z/test/wiki/RuConfig#recommendation)
+</details>
+<details><summary>[**Кастомизация**](https://github.com/abc-z/test/wiki/RuCustom)</summary> 
+ * [Дополнительные вкладки](https://github.com/abc-z/test/wiki/RuCustom#additional-tabs)
+ * [Добавление поля](https://github.com/abc-z/test/wiki/RuCustom#add-field)
+ * [Добавление вычислимого поля](https://github.com/abc-z/test/wiki/RuCustom#add-calc-field)
+ * [Создание своего шаблона](https://github.com/abc-z/test/wiki/RuCustom#create-template)
+</details>
