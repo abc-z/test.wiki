@@ -1,7 +1,5 @@
 ### Русский
-<details>
-  <summary>[**Описание**](https://github.com/abc-z/test/wiki/RuGeneral)</summary>
-  <p>
+<details><summary>[**Описание**](https://github.com/abc-z/test/wiki/RuGeneral)</summary>
   * [Введение](https://github.com/abc-z/test/wiki/RuGeneral#inroduction)
   * [Основные возможности](https://github.com/abc-z/test/wiki/RuGeneral#features)
   </p>
