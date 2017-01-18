@@ -2,25 +2,25 @@
 
 **Русский**
 
-* <details><summary>[Описание](https://github.com/abc-z/test/wiki/Install)</summary> 
+1.  <details><summary>[Описание](https://github.com/abc-z/test/wiki/Install)</summary> 
     <p>
     * Раздел1
     * Раздел2
     </p></details>
- * <details><summary>[Установка и настройка]()</summary> 
+ 2. <details><summary>[Установка и настройка]()</summary> 
     <p>
     * Раздел1
     * Раздел2
     </p>
     </details>
-    * <details><summary>[Кастомизация]()</summary>
+    3. <details><summary>[Кастомизация]()</summary>
          <p>
          * [Раздел1](http://ya.ru)
          * Раздел2
          </p>
   
       </details>
-        * <details><summary>[Для разработчиков]()</summary>
+        4. <details><summary>[Для разработчиков]()</summary>
              <p>
              * Раздел1
              * Раздел2
