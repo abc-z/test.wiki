@@ -4,8 +4,7 @@
   * [Введение](https://github.com/abc-z/test/wiki/RuGeneral#inroduction)
   * [Основные возможности](https://github.com/abc-z/test/wiki/RuGeneral#features)
   </p>
-</details><details>
-  <summary>[**Установка и настройка**](https://github.com/abc-z/test/wiki/RuConfig)</summary> 
+</details><details><summary>[**Установка и настройка**](https://github.com/abc-z/test/wiki/RuConfig)</summary> 
   <p>
   * [Системные требования](https://github.com/abc-z/test/wiki/RuConfig#system-requiments)
   * [Установка](https://github.com/abc-z/test/wiki/RuConfig#install)
