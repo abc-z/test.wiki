@@ -17,9 +17,7 @@
          <p>
          * [Раздел1](http://ya.ru)
          * Раздел2
-         </p>
-  
-      </details>
+         </p></details>
          4. <details><summary>[Для разработчиков]()</summary>
              <p>
              * Раздел1
