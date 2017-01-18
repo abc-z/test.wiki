@@ -15,7 +15,7 @@
     </details>
     * <details><summary>[Кастомизация]()</summary>
          <p>
-         * Раздел1
+         * [Раздел1](http://ya.ru)
          * Раздел2
          </p>
   
