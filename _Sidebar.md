@@ -1,10 +1,10 @@
 ### Русский
 
-<details><summary>[**Описание**](/RU)</summary>
+<details><summary>[**Описание**](./RU)</summary>
   <p>
-  * [Введение](/RU#inroduction)
+  * [Введение](./RU#inroduction)
 
-  * [Основные возможности](/RU#features)
+  * [Основные возможности](./RU#features)
   </p>
 </details>
 
