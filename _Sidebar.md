@@ -1,10 +1,10 @@
 ### Русский
 
-<details><summary>[**Описание**](https://github.com/abc-z/test/wiki/RuGeneral)</summary>
+<details><summary>[**Описание**](https://github.com/abc-z/test/wiki/RU)</summary>
   <p>
-  * [Введение](https://github.com/abc-z/test/wiki/RuGeneral#inroduction)
+  * [Введение](https://github.com/abc-z/test/wiki/RU#inroduction)
 
-  * [Основные возможности](https://github.com/abc-z/test/wiki/RuGeneral#features)
+  * [Основные возможности](https://github.com/abc-z/test/wiki/RU#features)
   </p>
 </details>
 
